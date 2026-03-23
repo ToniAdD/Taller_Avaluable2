@@ -1,0 +1,41 @@
+\section{Inequacions}
+\begin{enumerate}
+\item Trobar el conjunt de punts que satisfà la inequació següent 
+
+Resolem la inequació:
+$$ |x - |x - 2|| < 3 $$
+Cas 1: $x \ge 2$
+
+En aquest cas, $|x - 2| = x - 2$, per lo que:
+$$|x - (x - 2)| = |2| = 2 < 3 $$
+Es compleix per tot $x \ge 2$.
+
+Cas 2: $x < 2$
+
+Aquí, $|x - 2| = 2 - x$, llavors:
+$$ |x - (2 - x)| = |2x - 2| < 3 $$
+$$|2(x - 1)| < 3 \Rightarrow 2|x - 1| < 3$$
+$$|x - 1| < \frac{3}{2}$$
+$$-\frac{3}{2} < x - 1 < \frac{3}{2} \Rightarrow -\frac{1}{2} < x < \frac{5}{2}$$
+
+
+Fent la intersecció amb $x < 2$:
+$$ -\frac{1}{2} < x < 2$$
+
+\textbf{Solución final:}
+$$
+\boxed{(-\tfrac{1}{2}, 2) \cup [2, \infty) = (-\tfrac{1}{2}, \infty)}
+$$
+
+\item Determina el conjunt de punts que satisfan la següent inequació en funció de $a \in\mathbb{R}$ 
+$$
+x^2-ax \leq 2 \Leftrightarrow x^2-ax-2 \leq 0
+$$
+Primer de tot, calculem les arrels del polinomi $x^2-ax-2$. Si feim els comptes, tenim que $$x^2-ax-2 = (x-\frac{a-\sqrt{a^2+8}}{2})((x-\frac{a+\sqrt{a^2+8}}{2})$$ Observem que el polinomi és negatiu en $$
+x \in (\frac{a-\sqrt{a^2+8}}{2}, \frac{a+\sqrt{a^2+8}}{2})
+$$
+
+Per tant, $$x^2-ax \leq 2 \Leftrightarrow x^2-ax-2 \leq 0 \Leftrightarrow x \in \left[\frac{a-\sqrt{a^2+8}}{2}, \frac{a+\sqrt{a^2+8}}{2}\right]$$
+\textbf{Solución final:}
+$$ \boxed{x \in \left[\frac{a-\sqrt{a^2+8}}{2}, \frac{a+\sqrt{a^2+8}}{2}\right]} $$ Per tot $a \in \mathbb{R}$
+\end{enumerate}

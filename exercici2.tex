@@ -1,0 +1,78 @@
+
+\section{Complexos} 
+
+Demostrau que si $z_1$ i $z_2$ són les arrels del polinomi amb coeficients reals $x^2+ax+b $,aleshores $z_1^n+z_2^n\in\mathbb{R}$ amb $ n\in\mathbb{Z}^+$.\\
+
+
+Com que el polinomi té coeficients reals, les seves arrels o bé són reals, o bé són conjugades complexes.
+
+\begin{itemize}
+    \item Si $z_1,z_2\in\mathbb{R}$, llavors clarament
+   
+    $$z_1^n+z_2^n\in\mathbb{R}$$
+    \\
+
+    \item Si les arrels no són reals, aleshores
+    $$
+    z_2=\overline{z_1}.
+    $$
+    Per tant,
+    $$
+    z_2^n=(\overline{z_1})^n=\overline{z_1^n}.
+    $$
+    Així,
+    $$
+    z_1^n+z_2^n=z_1^n+\overline{z_1^n}.
+    $$
+    Però, per a qualsevol nombre complex $w$,
+    $$
+    w+\overline{w}=2Re(w)\in\mathbb{R}.
+    $$
+    En conseqüència,
+    $$
+    z_1^n+z_2^n\in\mathbb{R}.
+    $$
+\end{itemize}
+
+Per tant, en tots els casos,
+$$
+\boxed{z_1^n+z_2^n\in\mathbb{R},  n\in\mathbb{Z}^+.}
+$$
+
+
+
+En el cas concret
+$$
+x^2-2x+2=0,
+$$
+tenim
+$$
+z_1=1+i, z_2=1-i.
+$$
+
+Escrivim aquestes arrels en forma polar:
+$$
+1+i=\sqrt{2}\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right),
+$$
+$$
+1-i=\sqrt{2}\left(\cos\left(-\frac{\pi}{4}\right)+i\sin\left(-\frac{\pi}{4}\right)\right).
+$$
+
+Llavors,
+$$
+(1+i)^n=(\sqrt{2})^n\left(\cos\frac{n\pi}{4}+i\sin\frac{n\pi}{4}\right),
+$$
+$$
+(1-i)^n=(\sqrt{2})^n\left(\cos\frac{n\pi}{4}-i\sin\frac{n\pi}{4}\right).
+$$
+
+Sumant,
+$$
+z_1^n+z_2^n=(1+i)^n+(1-i)^n
+=2(\sqrt{2})^n\cos\left(\frac{n\pi}{4}\right).
+$$
+
+Així, el valor de l'expressió en funció de $n$ és
+$$
+\boxed{z_1^n+z_2^n=2(\sqrt{2})^n\cos\left(\frac{n\pi}{4}\right).}
+$$
